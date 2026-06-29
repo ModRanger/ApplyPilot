@@ -1,0 +1,68 @@
+{
+  "_note": "Pre-filled profile for Viet Bui. On your local machine: cp profile.viet.json profile.json (or paste values during `applypilot init`). Passwords intentionally blank — never commit them. Review salary numbers and add your LinkedIn URL before running.",
+  "personal": {
+    "full_name": "Viet Bui",
+    "preferred_name": "Viet",
+    "email": "viet.bui3@gmail.com",
+    "password": "",
+    "phone": "202-817-6601",
+    "address": "41 Hidden Field Dr.",
+    "city": "Gaithersburg",
+    "province_state": "Maryland",
+    "country": "United States",
+    "postal_code": "20878",
+    "linkedin_url": "https://www.linkedin.com/in/vietqbui",
+    "github_url": "",
+    "portfolio_url": "",
+    "website_url": ""
+  },
+  "work_authorization": {
+    "legally_authorized_to_work": "Yes",
+    "require_sponsorship": "No",
+    "work_permit_type": ""
+  },
+  "availability": {
+    "earliest_start_date": "Immediately",
+    "available_for_full_time": "Yes",
+    "available_for_contract": "Yes"
+  },
+  "compensation": {
+    "salary_expectation": "85000",
+    "salary_currency": "USD",
+    "salary_range_min": "60000",
+    "salary_range_max": "120000",
+    "currency_conversion_note": ""
+  },
+  "experience": {
+    "years_of_experience_total": "10",
+    "education_level": "",
+    "current_job_title": "Co-Founder & Partnerships Lead",
+    "current_company": "Bobos of War",
+    "target_role": "business development / partnerships / listings (crypto preferred); also entry-level AI business development (SDR/BDR), social media manager/coordinator, administrative/executive assistant, community manager, customer success, account management, and operations roles"
+  },
+  "skills_boundary": {
+    "languages": [],
+    "frameworks": [],
+    "devops": [],
+    "databases": [],
+    "tools": ["Discord", "Twitter/X", "CRM basics", "Google Workspace", "Excel/Sheets", "Notion"]
+  },
+  "resume_facts": {
+    "preserved_companies": ["Bobos of War", "Bethesda Salon", "Driftwood Kitchen"],
+    "preserved_projects": ["Bobos of War NFT launch", "Bobo Olympics event series"],
+    "preserved_school": "",
+    "real_metrics": [
+      "raised over $2M",
+      "40+ partnerships closed",
+      "11 employees managed",
+      "two salon locations with full P&L",
+      "promoted Line Cook to Executive Chef in 10 months"
+    ]
+  },
+  "eeo_voluntary": {
+    "gender": "Decline to self-identify",
+    "race_ethnicity": "Decline to self-identify",
+    "veteran_status": "I am not a protected veteran",
+    "disability_status": "I do not wish to answer"
+  }
+}
